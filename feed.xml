@@ -274,5 +274,20 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>№18. Двенадцать писем</title>
+      <description>Аудиосказание №18 · «Двенадцать писем» Бабушка умерла в марте, а квартиру мы разбирали в декабре. В стенном шкафу, за постельным бельём, я нашёл коробку из-под обуви. Внутри — двенадцать конвертов, перевязанных шерстяной ниткой. На каждом год её почерком. Последний без года: «открыть, когда будет трудно». Я сел на пол в прихожей и читал всю ночь. Про деда, которому она не сказала главного. Про сестру, с которой поссорилась в семьдесят девятом. Про пирог, который у нас всегда был на праздники. А в двенадцатом конверте лежал пустой лист.</description>
+      <itunes:summary>Аудиосказание №18 · «Двенадцать писем» Бабушка умерла в марте, а квартиру мы разбирали в декабре. В стенном шкафу, за постельным бельём, я нашёл коробку из-под обуви. Внутри — двенадцать конвертов, перевязанных шерстяной ниткой. На каждом год её почерком. Последний без года: «открыть, когда будет трудно». Я сел на пол в прихожей и читал всю ночь. Про деда, которому она не сказала главного. Про сестру, с которой поссорилась в семьдесят девятом. Про пирог, который у нас всегда был на праздники. А в двенадцатом конверте лежал пустой лист.</itunes:summary>
+      <itunes:author>Обитель сказаний</itunes:author>
+      <itunes:image href="https://bunin78-netizen.github.io/obitel-skazaniy-podcast/cover.jpg"/>
+      <guid isPermaLink="false">obitel-18</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+      <enclosure url="https://bunin78-netizen.github.io/obitel-skazaniy-podcast/ep18.mp3" length="4450383" type="audio/mpeg"/>
+      <itunes:duration>00:04:38</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
