@@ -289,5 +289,20 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>№19. Фонарик для Сони</title>
+      <description>Аудиосказание №19 · «Фонарик для Сони» Жила-была девочка Соня, и она боялась темноты. Не то чтобы очень — но вечером, когда выключали свет, шкаф в углу становился кем-то другим. Бабушка привезла коробку с ёлочными игрушками. Среди шаров лежал маленький железный фонарик — дедушкин. Он был путевым обходчиком и ходил ночью вдоль рельсов. Бабушка сказала: внутри у него маленькое солнце. Оно меньше ногтя, но когда кому-то рядом страшно, светит ярче. Через неделю фонарик перестал загораться.</description>
+      <itunes:summary>Аудиосказание №19 · «Фонарик для Сони» Жила-была девочка Соня, и она боялась темноты. Не то чтобы очень — но вечером, когда выключали свет, шкаф в углу становился кем-то другим. Бабушка привезла коробку с ёлочными игрушками. Среди шаров лежал маленький железный фонарик — дедушкин. Он был путевым обходчиком и ходил ночью вдоль рельсов. Бабушка сказала: внутри у него маленькое солнце. Оно меньше ногтя, но когда кому-то рядом страшно, светит ярче. Через неделю фонарик перестал загораться.</itunes:summary>
+      <itunes:author>Обитель сказаний</itunes:author>
+      <itunes:image href="https://bunin78-netizen.github.io/obitel-skazaniy-podcast/cover.jpg"/>
+      <guid isPermaLink="false">obitel-19</guid>
+      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
+      <enclosure url="https://bunin78-netizen.github.io/obitel-skazaniy-podcast/ep19.mp3" length="5511253" type="audio/mpeg"/>
+      <itunes:duration>00:05:44</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
